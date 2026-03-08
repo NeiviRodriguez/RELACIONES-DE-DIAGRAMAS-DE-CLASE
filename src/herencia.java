@@ -1,20 +1,17 @@
 public class herencia {
-    private String vehiculo;
-    private String moto;
-
-
-//herencia
-
-    public class vehiculo{
-        void marca(){
-            System.out.println("Honda");
-        }
-    }
-    public class moto  extends vehiculo{
-        void cilinadraje(){
-            System.out.println("El cilandraje es 200");
-
+    //clase vehiculo
+    public class vehiculo {
+        private void marca() {
+            System.out.println("Vehiculos marca Honda");
         }
     }
 
+    //herencia
+    public class moto extends vehiculo {
+        private void cilinadraje() {
+            System.out.println("El cilandraje de la Honda es 200");
+
+        }
+
+    }
 }
